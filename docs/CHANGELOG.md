@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-12-14
+
 ### Breaking
 
 - The extension methods (`AddAuthentication()`) moved to the `Cirreum.Runtime` namespace, the one an application
