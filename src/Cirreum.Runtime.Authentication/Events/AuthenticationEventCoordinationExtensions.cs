@@ -60,8 +60,8 @@ public static class AuthenticationEventCoordinationExtensions {
 	/// coordination backends when running active-active.
 	/// </para>
 	/// <para>
-	/// Serverless hosts are out of scope: a Functions host doesn't hold a long-lived
-	/// subscriber; those heads rely on boot hydration and per-request consult.
+	/// A host that does not stay running holds no long-lived subscriber; it relies on
+	/// boot hydration and per-request consult.
 	/// </para>
 	/// </remarks>
 	public static IAuthenticationBuilder AddEventCoordination(this IAuthenticationBuilder builder) {
