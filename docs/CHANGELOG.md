@@ -9,6 +9,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Breaking
+
+- The extension methods (`AddAuthentication()`) moved to the `Cirreum.Runtime` namespace, the one an application
+  already imports for `DomainApplication`. See `MIGRATION-v2.md`.
+
+### Updated
+
+- Updated NuGet packages (.NET 10.0.16 security servicing wave).
+
 ## [1.5.2] - 2026-11-29
 
 ### Updated

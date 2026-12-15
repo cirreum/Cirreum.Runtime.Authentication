@@ -1,4 +1,4 @@
-﻿namespace Microsoft.Extensions.Hosting;
+﻿namespace Cirreum.Runtime;
 
 using Cirreum;
 using Cirreum.Authentication;
@@ -13,6 +13,7 @@ using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.DependencyInjection.Extensions;
+using Microsoft.Extensions.Hosting;
 
 /// <summary>
 /// App-facing extensions for composing the Cirreum Authentication track.

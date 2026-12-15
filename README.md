@@ -29,7 +29,6 @@ dotnet add package Cirreum.Runtime.Authentication
 
 ```csharp
 using Cirreum.Runtime;
-using Microsoft.Extensions.Hosting;
 
 var builder = DomainApplication.CreateBuilder(args);
 
